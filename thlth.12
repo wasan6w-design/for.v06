@@ -3,15 +3,15 @@
       <h2>Tranees List</h2>
       <table border="1">
          <tr bgcolor="#9acd32">
-            <th>Name</th>
-            <th>Email</th>
-            <th>Course</th>
-            <th>Action</th>
+            <th>name</th>
+            <th>email</th>
+            <th>course</th>
+            <th>action</th>
          </tr>
          <tr>
-            <td/>
-            <td/>
-            <td/>
+            <td>wasan</td>
+            <td>kh251499@ic.edu.sa</td>
+            <td>SD</td>
             <td>
                <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="0"/>
@@ -20,9 +20,9 @@
             </td>
          </tr>
          <tr>
-            <td/>
-            <td/>
-            <td/>
+            <td>raghad</td>
+            <td>kh251488@ic.edu.sa</td>
+            <td>IT</td>
             <td>
                <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="1"/>
@@ -31,9 +31,9 @@
             </td>
          </tr>
          <tr>
-            <td/>
-            <td/>
-            <td/>
+            <td>remas</td>
+            <td>kh251477@ic.edu.sa</td>
+            <td>SD</td>
             <td>
                <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="2"/>
@@ -42,9 +42,9 @@
             </td>
          </tr>
          <tr>
-            <td/>
-            <td/>
-            <td/>
+            <td>abrar</td>
+            <td>kh251466@ic.edu.sa</td>
+            <td>IT</td>
             <td>
                <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="3"/>
