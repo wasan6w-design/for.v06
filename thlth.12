@@ -1,60 +1,62 @@
 <html>
    <body>
-      <h2>TList</h2>
+      <h2>Tranees List</h2>
       <table border="1">
-	  
-         <tr>
+         <tr bgcolor="#9acd32">
             <th>Name</th>
             <th>Email</th>
             <th>Course</th>
             <th>Action</th>
          </tr>
-		 
          <tr>
-            <td>Wasan</td>
-            <td>wasan@ic.edu.sa</td>
-            <td>DS</td>
+            <td/>
+            <td/>
+            <td/>
             <td>
-			
-               <form method="post" action="Delete.php">
+               <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="0"/>
-                  <input type="submit" value="Delet"/>
+                  <input type="submit" value="Delete"/>
                </form>
             </td>
          </tr>
-		 
-		 
          <tr>
-            <td>Lujain</td>
-            <td>Lujain@ic.edu.sa</td>
-            <td>IT</td>
+            <td/>
+            <td/>
+            <td/>
             <td>
-			
-               <form method="post" action="Delete.php">
+               <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="1"/>
-                  <input type="submit" value="Delet"/>
+                  <input type="submit" value="Delete"/>
                </form>
             </td>
          </tr>
-		 
          <tr>
-            <td>Sarah</td>
-            <td>Sarah@ic.edu.sa</td>
-            <td>SD</td>
+            <td/>
+            <td/>
+            <td/>
             <td>
-			
-               <form method="post" action="Delete.php">
+               <form method="post" action="delete.php">
                   <input type="hidden" name="index" value="2"/>
-                  <input type="submit" value="Delet"/>
+                  <input type="submit" value="Delete"/>
                </form>
             </td>
          </tr>
-		 
+         <tr>
+            <td/>
+            <td/>
+            <td/>
+            <td>
+               <form method="post" action="delete.php">
+                  <input type="hidden" name="index" value="3"/>
+                  <input type="submit" value="Delete"/>
+               </form>
+            </td>
+         </tr>
       </table>
       <h3>Add New Trainee</h3>
-      <form method="post" action="Insert.php">
+      <form method="post" action="insert.php">
          <input type="text" name="name"/>
-         <input type="text" name="email"/>
+         <input type="email" name="email"/>
          <input type="text" name="course"/>
          <input type="submit" value="Add"/>
       </form>
